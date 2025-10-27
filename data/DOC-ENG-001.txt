@@ -1,0 +1,14 @@
+DOC-ENG-001: Post-Mortem Report: March 2024 System Outage
+A critical document detailing a past failure, establishing the explicit event and root cause for subsequent mandatory changes.
+
+Date of Report: 2024-04-15 Governing Entity: Product Engineering Version: V1.0 (LT Tier)
+
+Event Summary: On March 12, 2024, the corporate Staging Environment was compromised, leading to a 36-hour service interruption and significant data exposure.
+
+Root Cause Analysis (RCA) The compromise was traced to a specific vulnerability: weak corporate password and PIN enforcement.
+
+Finding: A successful brute-force attack was carried out on an inactive administrative account. The success of this attack was directly attributable to the former 6-character PIN policy, which offered insufficient complexity and hashing strength.
+
+Conclusion: The former 6-character PIN length was definitively the single Root Cause for this critical incident.
+
+Mandatory Remediation This finding directly necessitates a security policy revision to prevent recurrence. This root cause analysis is the official evidence cited in the Quarterly Security Audit Findings Q3-2024 <Referenced-Document: DOC-SEC-003> that mandates the immediate increase of device PINs to 10 characters. Total word count: 187.

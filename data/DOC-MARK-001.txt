@@ -1,0 +1,14 @@
+DOC-MARK-001: Q4 Marketing Campaign Brief: "Atlas" Launch
+This marketing document defines the promotional budget and claims, setting up a financial and a factual conflict.
+
+Effective Date: 2025-11-01 Governing Entity: Marketing Department Version: V1.0 (LT Tier)
+
+I. Campaign Focus: Mobile Experience The primary campaign message for the Q4 launch is focused on product accessibility and responsiveness.
+
+Key Message (Claim): "Atlas provides seamless mobile integration and high-fidelity data visualization on any device." This message must be directly verified against the product specification claims.
+
+Target Audience: Mobile-first enterprise users.
+
+II. Budget Allocation A total campaign budget of $75,000 has been approved for Q4. The digital advertising spend of $50,000 is to be routed through Cost Center CEN-45. This allocation adheres to the budget limits and approval flow defined in the Departmental Cost Center Codes and Approvers List <Referenced-Document: DOC-FIN-002>.
+
+Factual Conflict Warning: The Key Message of "seamless mobile integration" must be cross-referenced with the Product Known Issues Log <Referenced-Document: DOC-PROD-002> to ensure the team is aware of Bug ID 451 before public release. Total word count: 213.

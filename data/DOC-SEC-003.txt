@@ -1,0 +1,20 @@
+DOC-SEC-003: Quarterly Security Audit Findings Q3-2024 (HOT Tier)
+The pivotal document that sets a new, mandatory requirement, explicitly linking a past incident to a current policy change.
+
+Date of Audit Completion: 2024-10-15 Governing Entity: Security & Compliance Version: V1.0 (HOT Tier)
+
+Executive Summary: High-Risk Vulnerabilities This report identifies critical security vulnerabilities requiring immediate, mandatory remediation. Due to the high risk posed, this document is designated HOT Tier; while not yet signed off by the Executive Committee, its mandates must be acted upon instantly by the relevant departments. It represents the most current understanding of enterprise risk.
+
+Finding 1.1: Weak PIN Complexity on Mobile Devices (CRITICAL)
+
+Vulnerability: Corporate devices are currently configured to accept an insufficient 6-character PIN length. This was found to be the explicit vector for the major breach in March 2024.
+
+Root Cause Analysis: The lack of robust password hashing and the short PIN length were the direct result of the system failure documented in the Post-Mortem Report: March 2024 System Outage <Referenced-Document: DOC-ENG-001>.
+
+Mandate: All device PINs must be immediately increased to a minimum of 10 alphanumeric characters. This requires an urgent update to the Mobile Device Configuration Guide <Referenced-Document: DOC-IT-001>.
+
+Finding 2.0: Supplier Vetting Deficiency (HIGH)
+
+Compliance checks found a material deviation from the required Supplier Vetting and Compliance Checklist <Referenced-Document: DOC-LEG-001>. Two active vendors were onboarded without verifying key ethics training completion of the vetting staff.
+
+This HOT tier document overrides the older, high-level Internal Audit Report Executive Summary Q2 <Referenced-Document: DOC-COMP-001>, as specific evidence of a past failure has necessitated a rapid policy correction. Total word count: 326.

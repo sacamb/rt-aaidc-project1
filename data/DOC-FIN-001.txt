@@ -1,0 +1,14 @@
+DOC-FIN-001: Expense Report Policy and Submission Guidelines
+A core financial policy containing conditional spending rules and limits, essential for multi-hop expense queries.
+
+Effective Date: 2025-01-01 Governing Entity: Finance Department Version: V1.2 (LT Tier)
+
+I. General Expense Submission Rules All expenses must be submitted within 30 days of the transaction date. An itemized receipt is mandatory for all transactions exceeding $25. Any expense that exceeds the authorized limit for the employee’s assigned cost center will be automatically rejected.
+
+II. Daily Meal and Travel Limits
+
+Standard Daily Meal Limit: All employees, regardless of classification (FT, PT) or department, are subject to a maximum daily meal limit of $100.00 USD. This limit is defined against the employee status in the Employee Onboarding Handbook <Referenced-Document: DOC-HR-001>.
+
+Conditional Exemption (Executive Cost Centers): Employees assigned to the Executive Cost Center CEN-12 (as defined in DOC-FIN-002) are permitted to exceed the $100 daily limit, provided a detailed business rationale is attached and approved by the CEO’s office prior to submission.
+
+III. Mandatory Compliance Check All expense submissions must be tagged with the employee's correct Cost Center Code (e.g., CEN-45 for Marketing), as this code determines the applicable budget and approval workflow outlined in the Departmental Cost Center Codes and Approvers List <Referenced-Document: DOC-FIN-002>. Total word count: 275.

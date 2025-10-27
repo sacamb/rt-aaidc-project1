@@ -1,0 +1,20 @@
+DOC-HR-001: Employee Onboarding Handbook: Core HR Policies
+This section defines mandatory employee statuses and their associated core entitlements, forming the starting point for benefits and expense queries.
+
+Effective Date: 2024-09-01 Governing Entity: Human Resources Version: V3.0 (LT Tier)
+
+I. Employee Classification Definitions All personnel are classified into three primary categories for benefits, access, and financial limits:
+
+Full-Time Employee (FT): Standard 40-hour work week. Eligible for all benefits. Subject to expense limits defined by the specific cost center (e.g., Marketing employees use Cost Center CEN-45).
+
+Part-Time Employee (PT): Works less than 30 hours per week. Eligible for base health coverage only. PT status employees must use Cost Center CEN-88.
+
+Contractor (CTR): Non-employee status. Ineligible for most benefits. Contractors are subject to a maximum expense limit of $50 per day, regardless of project.
+
+II. Corporate Expense Eligibility Reimbursement for business-related expenses is contingent upon employee classification and adherence to the Expense Report Policy and Submission Guidelines <Referenced-Document: DOC-FIN-001>.
+
+Marketing Department Personnel (FT Status): All Full-Time employees within the Marketing department (Cost Center CEN-45) are authorized to submit expenses up to the maximum limit defined in DOC-FIN-001.
+
+Executive Leadership (FT Status): Executive personnel (Cost Center CEN-12) are permitted expanded financial allowances and are exempt from standard daily limits, provided expenses align with the Q3 Executive Strategy Review <Referenced-Document: DOC-EXEC-001>.
+
+III. Training Requirements All employees must complete mandatory Annual Ethics Training. Specific departmental compliance training is detailed in the Employee Training Requirements Matrix <Referenced-Document: DOC-HR-002>. Failure to complete compliance training before the deadline results in a security hold on network privileges. Total word count: 350.

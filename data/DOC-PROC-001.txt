@@ -1,0 +1,18 @@
+DOC-PROC-001: Standard Software Release Deployment Protocol
+This procedural document defines a fixed sequence of steps, crucial for setting up a temporal conflict scenario.
+
+Effective Date: 2025-06-01 Governing Entity: DevOps Version: V2.0 (LT Tier)
+
+Mandatory Deployment Sequence (Atlas Software) The following five steps must be executed sequentially for any non-emergency production deployment:
+
+Code Freeze (Day -5): All feature development must halt. Final code commit must be approved by two senior engineers.
+
+QA Sign-Off (Day -2): The Quality Assurance team must provide written sign-off that the release candidate passes all mandatory regression tests, explicitly including the check for known defects listed in DOC-PROD-002.
+
+Pre-Deployment Check (Day -1): Verify system dependencies and rollback procedures. Ensure the relevant Cost Center Codes <Referenced-Document: DOC-FIN-002> are notified of potential resource use.
+
+Maintenance Window Verification (Mandatory Conflict Check): Crucially, the deployment lead must verify that the scheduled deployment time does not overlap with any planned maintenance for the Staging or Production systems. This check must reference the IT Systems Scheduled Maintenance Calendar Q4 <Referenced-Document: DOC-LOG-001>. If a conflict is found (e.g., if a maintenance window is listed for the deployment date), deployment must be rescheduled.
+
+Deployment (Day 0): Execution of automated deployment scripts.
+
+Post-Deployment: Upon completion, the deployment team must confirm that the system capacity remains aligned with the certified claim of 1,000 transactions per second defined in DOC-PROD-001. Total word count: 323.

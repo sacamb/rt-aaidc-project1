@@ -1,0 +1,15 @@
+DOC-FIN-002: Departmental Cost Center Codes and Approvers List
+This structured reference document provides the necessary categorical data to link employee status to financial approval chains.
+
+Effective Date: 2025-01-01 Governing Entity: Finance Department Version: V1.0 (LT Tier)
+
+This list defines the current departmental spending authorities, budget limitations, and the mandatory approver hierarchy.
+
+Department Name,Cost Center Code,Primary Approver,Annual Budget Limit
+Executive Leadership,CEN-12,CEO (J. Carter),"$15,000,000"
+Marketing & Communications,CEN-45,A. Singh,"$4,500,000"
+IT Service Desk,CEN-72,R. Lee,"$950,000"
+Part-Time Personnel,CEN-88,M. Rodriguez,"$300,000"
+IT Security & Risk,CEN-90,C. Chen,"$1,500,000"
+
+Note: For all Full-Time Employees <Referenced-Document: DOC-HR-001>, the assigned cost center code dictates which conditional spending rules from Expense Report Policy and Submission Guidelines <Referenced-Document: DOC-FIN-001> apply. For example, CEN-12 is exempt from the standard meal limit, while CEN-45 is subject to it. Total word count: 153.

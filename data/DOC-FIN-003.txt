@@ -1,0 +1,16 @@
+DOC-FIN-003: Quarterly Budget Allocation Memo Q4
+This memo introduces a sudden, temporary financial change based on the audit findings, necessary for testing the RAG system’s ability to handle transient data updates.
+
+Effective Date: 2025-11-01 Governing Entity: Finance Department Version: V1.0 (HOT Tier)
+
+Subject: Urgent Q4 Budget Reallocation for Security Remediation This memo authorizes an immediate, temporary budget transfer to support the mandatory security remediation efforts stemming from the Quarterly Security Audit Findings Q3-2024 <Referenced-Document: DOC-SEC-003>.
+
+Action Mandate: The IT Security & Risk department (Cost Center CEN-90) requires immediate funding to procure specialized security monitoring tools and staff temporary contractors to implement the new 10-character PIN rule.
+
+Budget Increase: An additional $20,000 has been allocated to Cost Center CEN-90, effective today.
+
+Source of Funds: This allocation is a transfer from the Marketing & Communications general contingency budget (CEN-45).
+
+Impact: This increase temporarily pushes Cost Center CEN-90’s total available budget above the Annual Budget Limit listed in the Departmental Cost Center Codes and Approvers List <Referenced-Document: DOC-FIN-002>. This is a temporary override and must be justified in the end-of-quarter financial review.
+
+This document is HOT Tier due to the transient nature of the budget shift. Total word count: 198.

@@ -1,0 +1,14 @@
+DOC-HR-002: Employee Training Requirements Matrix
+This document provides the definitive verification source for compliance training completion.
+
+Effective Date: 2025-01-01 Governing Entity: Human Resources Version: V1.0 (LT Tier)
+
+This matrix defines the mandatory training courses by department. All deadlines are end-of-quarter.
+
+Department,Mandatory Training Course,Completion Deadline
+All Employees,Annual Ethics Review,Q4 2025
+Vendor Management Team,Ethics and Anti-Corruption Module,Q2 2025
+IT Security & Risk,Advanced Penetration Testing 101,Q3 2025
+Product Engineering,Secure Coding Principles,Q4 2025
+
+Note: The completion of the Ethics and Anti-Corruption Module is required for all personnel involved in supplier vetting, as mandated by the Supplier Vetting and Compliance Checklist <Referenced-Document: DOC-LEG-001>. Total word count: 112.

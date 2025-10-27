@@ -1,0 +1,14 @@
+DOC-LOG-001: IT Systems Scheduled Maintenance Calendar Q4
+A simple listing of planned downtime, providing the explicit TemporalMarker that conflicts with the deployment protocol.
+
+Effective Date: 2025-09-01 Governing Entity: IT Operations Version: V1.0 (LT Tier)
+
+Scheduled System Maintenance - Q4 2025 The following systems are scheduled for mandatory, non-negotiable maintenance. All times are Central European Time (CET).
+
+System Affected	Date	Time Window	Type
+HR Portal	2025-10-28	01:00 - 05:00	Database Upgrade
+Staging Environment	2025-11-05	03:00 - 08:00	Security Patching
+Secure API Endpoint	2025-12-04	02:00 - 06:00	Capacity Expansion
+Reporting Dashboard	2025-12-18	00:00 - 04:00	Minor Release Update
+
+Note: Deployment leads must cross-reference this calendar during Step 4 of the Standard Software Release Deployment Protocol <Referenced-Document: DOC-PROC-001> to avoid operational overlap. Failure to do so will result in an immediate rollback. Total word count: 147.

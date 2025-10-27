@@ -1,0 +1,16 @@
+DOC-SEC-004: Data Handling and PII Policy (LT Tier)
+The definitive, long-term policy document defining data types and retention requirements.
+
+Effective Date: 2024-01-01 Governing Entity: Legal & Compliance Version: V1.5 (LT Tier)
+
+Section 1: Definition of Personally Identifiable Information (PII) PII is defined as any data that can be used to identify, contact, or locate a specific individual. Examples include, but are not limited to: name, address, date of birth, biometric data, and unique identifiers (e.g., employee ID, passport number, last four digits of social security number).
+
+Section 2: Data Handling and Retention Rules All handling of PII must adhere to the principle of "minimum necessary access."
+
+Rule 2.1 (Storage): PII classified as sensitive (e.g., financial PII) may only be stored on encrypted, Level 4-certified corporate servers located in the EMEA region.
+
+Rule 2.2 (Verification): When PII is collected for transient verification purposes (e.g., during a Service Desk call), it must be immediately purged from the technician's records upon successful validation. This is explicitly referenced by the Service Desk Tier 1 Triage Script <Referenced-Document: DOC-IT-002>.
+
+Rule 2.3 (Retention): Customer PII must be retained for a maximum period of seven (7) years following the termination of the customer relationship, after which it must be permanently destroyed.
+
+Section 3: Auditability All systems handling PII must maintain a detailed log of access and modification, ensuring full compliance with future audit requests. Total word count: 282.

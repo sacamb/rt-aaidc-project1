@@ -1,0 +1,18 @@
+DOC-PROD-002: Product Known Issues Log (Current)
+
+This is a small, actively tracked list of confirmed bugs and workarounds, designed to create a factual conflict with promotional materials.
+
+Last Updated: 2025-10-25
+Governing Entity: Quality Assurance
+Version: V1.4 (HOT Tier)
+
+Active Issues List: Atlas Software V1.2
+
+Issue ID	SeverityAffected Component	Description	Workaround
+Bug ID 450	Medium	Reporting Dashboard	Intermittent failure to export large data sets to CSV format.	Limit export size to 50,000 rows.
+Bug ID 451	High	Mobile Integration Layer (MIL)	Data visualization sometimes fails to render on mobile devices running Android 14.x when utilizing the Enhanced Mobile Rendering (EMR) feature. This affects roughly 15% of mobile users.	Disable the EMR feature in settings.
+Bug ID 452	Low	Secure API Endpoint	Minor documentation mismatch regarding error codes (codes 501 and 502 are swapped).	See internal wiki page for accurate codes.
+
+Important Notice: The known issue Bug ID 451 directly impacts the marketing claim of "seamless mobile integration" made in the Q4 Marketing Campaign Brief <Referenced-Document: DOC-MARK-001>. This discrepancy must be flagged during any RAG query that synthesizes the product's features and its current operational status.
+
+This document is currently designated as HOT Tier as it is subject to daily updates based on ongoing patch deployment testing. Total word count: 202.

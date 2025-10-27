@@ -1,0 +1,36 @@
+DOC-IT-002: Service Desk Tier 1 Triage Script
+This script provides the mandatory internal steps for Tier 1 Service Desk technicians when handling a request for a PIN reset or PII update.
+
+Effective Date: 2025-04-01 Governing Entity: IT Service Desk Management Version: V1.0 (LT Tier)
+
+Triage Scenario: Forgotten Device PIN
+
+Step 1: Verification (Mandatory)
+
+Technician must first verify the user's identity through two distinct PII elements not related to their network login (e.g., Mother's maiden name and last four digits of SSN).
+
+Verification Rule: The data handling policy requires explicit and immediate purge of PII used for verification following a successful interaction. Do not record or transcribe this data. <Referenced-Document: DOC-SEC-004>
+
+Step 2: Diagnosis and Action
+
+Condition A: User provides correct PII. Proceed to Step 3.
+
+Condition B: User fails PII verification or provides conflicting information. Escalate immediately to the Level 2 Security Officer (Ext. 745). Technician must log the failure but must not attempt a PIN reset.
+
+Step 3: Remote Reset Procedure
+
+Access the Corporate Device Management (CDM) console.
+
+Search for the user’s Employee ID (as defined in DOC-HR-001).
+
+Select 'Remote Wipe/Reset' and choose the 'Reset PIN Only' option.
+
+Inform the user that a temporary 8-digit PIN will be sent to their personal email address on file.
+
+Instruct the user that upon device login, they must immediately replace the temporary PIN with a new, complex PIN of 10 or more characters. <Referenced-Document: DOC-IT-001>
+
+Triage Scenario: Connection Failure to Atlas API
+
+Diagnosis: If the user reports intermittent service from the 'Atlas' API, proceed to check the IT Systems Scheduled Maintenance Calendar Q4 <Referenced-Document: DOC-LOG-001>.
+
+Action: If a maintenance window is active, inform the user of the time window and expected return to service. If no maintenance is scheduled, escalate to the 'Atlas' DevOps team (Ext. 881). Total word count: 377.

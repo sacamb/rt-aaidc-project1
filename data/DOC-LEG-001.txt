@@ -1,0 +1,20 @@
+DOC-LEG-001: Supplier Vetting and Compliance Checklist
+Defines the mandatory legal and compliance standards required for onboarding any external supplier.
+
+Effective Date: 2025-02-15 Governing Entity: Legal & Risk Version: V1.1 (LT Tier)
+
+Mandatory Vetting Standards for New Suppliers
+
+I. Financial Stability Check
+
+Vendor must provide audited financial statements for the last three years.
+
+The Risk department must review the vendor’s Debt-to-Equity ratio.
+
+II. Mandatory Compliance Standards
+
+Standard 3.1 (PII Handling): Vendor must provide proof of ISO 27001 certification if they process any PII on behalf of Aether Dynamics (as defined in DOC-SEC-004).
+
+Standard 3.2 (Staff Training Requirement): All Aether Dynamics employees involved in the supplier vetting or contracting process must have a current certificate of completion for the "Ethics and Anti-Corruption Module." This training requirement is tracked via the Employee Training Requirements Matrix <Referenced-Document: DOC-HR-002>. This is a non-negotiable legal requirement.
+
+III. Contractual Linkages The final contract must explicitly reference the Executive Strategy Goals defined in Q3 Executive Strategy Review <Referenced-Document: DOC-EXEC-001>, demonstrating alignment with corporate objectives. Total word count: 235.

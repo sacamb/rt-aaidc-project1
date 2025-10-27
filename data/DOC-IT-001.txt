@@ -1,0 +1,38 @@
+DOC-IT-001: Mobile Device Configuration Guide
+This document details the mandatory setup procedure for all corporate mobile devices accessing the Aether Dynamics network.
+
+Effective Date: 2025-01-15 Governing Entity: IT Operations Version: V1.1 (LT Tier)
+
+I. Prerequisites for Network Access
+
+Device must run the latest two generations of its native operating system (iOS 17.x or Android 14.x or newer).
+
+Enrollment in the Corporate Device Management (CDM) system is mandatory. Use the token provided by the Service Desk.
+
+Successful completion of the mandatory "Secure Access Module" (SAM) training.
+
+Activation of Multi-Factor Authentication (MFA) on the core email account.
+
+II. Mandatory Device Security Procedures In compliance with the mandatory remediation action outlined in a recent security assessment, all corporate mobile devices must adhere to the updated PIN and encryption requirements. Failure to comply will result in automatic de-provisioning from the network within 48 hours.
+
+PIN Complexity: The Device PIN must be a minimum of 10 alphanumeric characters and cannot contain sequential digits or common words.
+
+Automatic Lockout: Device lockout must be enabled after 60 seconds of inactivity.
+
+Encryption: Full-disk encryption must be active and verifiable by the CDM system.
+
+These mandatory PIN complexity rules are a direct result of the high-risk finding detailed in the Quarterly Security Audit Findings Q3-2024 <Referenced-Document: DOC-SEC-003>. Any deviation from this 10-character rule is considered a critical policy violation.
+
+III. Email Setup Procedure (Step-by-Step)
+
+Open the device's native Mail application.
+
+Select 'Add Account' and choose 'Corporate Exchange.'
+
+Enter your full corporate email address and password.
+
+The device will be prompted to connect to the CDM system. Approve the connection.
+
+The device will enforce the 10-character PIN and encryption settings listed above.
+
+Upon successful policy enforcement, the email and calendar services will synchronize. Total word count: 322.
